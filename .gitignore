@@ -1,0 +1,11 @@
+# Experimental data is not redistributed here - see README
+*.csv
+*.xlsx
+*.xls
+
+# Outputs
+*.png
+*.pdf
+Results/
+__pycache__/
+*.pyc
