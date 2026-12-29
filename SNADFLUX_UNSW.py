@@ -1116,7 +1116,7 @@ class HybridAnammoxModel:
         self.k_La_saturated = 4.0     # 1/day (with built-in temporal decay)
         self.k_cod_aero_d = 0.30
 
-        self.sz_batch_initial_o2 = 4.5
+        self.sz_batch_initial_o2 = 5.5
 
         self.T = 25.0
         self.theta_nit = 1.062
@@ -1128,7 +1128,7 @@ class HybridAnammoxModel:
             'nitratation': {'type': 'truncnorm', 'mu': 2.0, 'sigma': 1.5, 'range': (0.01, 2.4)},
             'denitrification': {'type': 'uniform', 'range': (0.05, 5.0)},
             'anammox_unsaturated': {'type': 'truncnorm', 'mu': 0.50, 'sigma': 0.50, 'range': (0.05, 1.6)},
-            'anammox_saturated': {'type': 'truncnorm', 'mu': 0.80, 'sigma': 0.50, 'range': (0.05, 1.6)}
+            'anammox_saturated': {'type': 'truncnorm', 'mu': 2.0, 'sigma': 1.50, 'range': (0.05, 1.6)}
         }
 
         self.stage1_sz_species_weights = {'NH4_N': 1.0, 'NO2_N': 1.0, 'NO3_N': 1.0}
