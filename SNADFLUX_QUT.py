@@ -1063,7 +1063,7 @@ class HybridAnammoxModel:
         self.KO_AOB = self.KOnit      # nitritation,  NH4 -> NO2
         self.KO_NOB = self.KOnit      # nitratation,  NO2 -> NO3
         self.K_NH4_anammox = 0.3
-        self.K_NO2_anammox = 0.3
+        self.K_NO2_anammox = 0.03
         self.KCODden = 30.0
         self.O2_sat_conc = 8.4
 
@@ -1083,7 +1083,7 @@ class HybridAnammoxModel:
         self.sz_o2_decay_delay_h = 24.0   # hours at full reaeration
         self.sz_o2_decay_tau_h = 24.0     # e-folding time thereafter, hours
 
-        self.sz_batch_initial_o2 = 5.5
+        self.sz_batch_initial_o2 = 4.5
 
         self.T = 25.0
         self.theta_nit = 1.062
@@ -1095,8 +1095,8 @@ class HybridAnammoxModel:
             'nitratation':              {'type': 'truncnorm', 'mu': 2.5, 'sigma': 1.5, 'range': (0.01, 15.0)},   # d^-1, Table S3
             'denitrification_step1':    {'type': 'truncnorm', 'mu': 0.5, 'sigma': 0.5,   'range': (0.05, 5.0)},   # d^-1, Table S3
             'denitrification_step2':    {'type': 'truncnorm', 'mu': 0.5, 'sigma': 0.5,   'range': (0.05, 5.0)},
-            'anammox_unsaturated':      {'type': 'truncnorm', 'mu': 0.60, 'sigma': 0.30, 'range': (0.05, 1.6)},  # mg N/L/d
-            'anammox_saturated':        {'type': 'truncnorm', 'mu': 0.80, 'sigma': 0.50, 'range': (0.05, 1.6)}   # mg N/L/d
+            'anammox_unsaturated':      {'type': 'truncnorm', 'mu': 0.60, 'sigma': 0.30, 'range': (0.05, 1.5)},  # mg N/L/d
+            'anammox_saturated':        {'type': 'truncnorm', 'mu': 0.80, 'sigma': 0.50, 'range': (0.05, 1.5)}   # mg N/L/d
         }
 
         self.default_cod_values = {
