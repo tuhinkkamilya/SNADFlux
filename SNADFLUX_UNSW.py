@@ -8062,7 +8062,7 @@ def main():
     print("BOOTSTRAP CALIBRATION (PRIMARY)")
     print(f"{'='*80}")
 
-    n_boot = int(_safe_input("\nNumber of bootstrap iterations [50]: ", "50"))
+    n_boot = int(_safe_input("\nNumber of bootstrap iterations [100]: ", "100"))
     n_iter_s1 = int(_safe_input("Stage 1 MCMC iterations per bootstrap [8000]: ", "8000"))
     burnin_s1 = int(_safe_input("Stage 1 burnin per bootstrap [2000]: ", "2000"))
     n_iter_s2 = int(_safe_input("Stage 2 MCMC iterations per bootstrap [8000]: ", "8000"))
